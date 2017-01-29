@@ -1,7 +1,7 @@
 # Overview
 This is the react-native application inspired by the card-based view, like Pinterest.  
 The part of back-end uses the Django Rest Framework(with mysql), and This repository just open to the public the front-end part.  
-This is the massive in applications what I have developed, so I tried many things that I hadn't tried before.
+This is the massive application what I have developed, so I tried many things that I hadn't tried before.
 
 # 개요
 이 앱은 핀터레스트같이 생긴 SNS를 만들고싶어서 만든 리액트 네이티브 앱임  
