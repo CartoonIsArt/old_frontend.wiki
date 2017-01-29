@@ -1,5 +1,3 @@
-# Welcome to the shyA-front wiki!
-
 # Overview
 This is the react-native application inspired by the card-based view, like Pinterest.
 The part of back-end uses the Django Rest Framework(with mysql), and This repository just open to the public the front-end part.
