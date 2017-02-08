@@ -10,3 +10,5 @@ This is the massive application what I have developed, so I tried many things th
 
 
 + 깃 진짜 엄청 편하네 왜 이걸 진작 안썼지
+
+[데이터 소모]
